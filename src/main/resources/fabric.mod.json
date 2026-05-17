@@ -8,8 +8,8 @@
 		"Puginator5000"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://puginator5000.net/",
+		"sources": "https://github.com/Puginator5000/Fabric-Tutorial-1.21.X"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/tutorial-mod/icon.png",
